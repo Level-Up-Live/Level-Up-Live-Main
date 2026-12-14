@@ -4,5 +4,13 @@
     { "source": "/", "destination": "/home", "permanent": true },
     { "source": "/index", "destination": "/home", "permanent": true },
     { "source": "/index.html", "destination": "/home", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/player-iq/privacy", "destination": "https://lul-player-iq.vercel.app/privacy.html" },
+    { "source": "/player-iq/privacy.html", "destination": "https://lul-player-iq.vercel.app/privacy.html" },
+    { "source": "/player-iq/support", "destination": "https://lul-player-iq.vercel.app/support.html" },
+    { "source": "/player-iq/support.html", "destination": "https://lul-player-iq.vercel.app/support.html" },
+    { "source": "/player-iq/terms", "destination": "https://lul-player-iq.vercel.app/terms.html" },
+    { "source": "/player-iq/terms.html", "destination": "https://lul-player-iq.vercel.app/terms.html" }
   ]
 }
